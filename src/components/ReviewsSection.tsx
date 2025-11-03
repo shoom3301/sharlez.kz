@@ -1,14 +1,15 @@
 import { reviews } from '@/app/data';
+import { i18n } from '@/i18n';
 
 export default function ReviewsSection() {
   return (
     <section id="reviews" className="py-12 sm:py-16 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-center text-gray-900 mb-3 sm:mb-4">
-          Отзывы клиентов
+          {i18n.reviews.title}
         </h2>
         <p className="text-center text-gray-600 mb-8 sm:mb-12 text-base sm:text-lg">
-          Что говорят обо мне мои клиенты
+          {i18n.reviews.subtitle}
         </p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {reviews.map((review, index) => (

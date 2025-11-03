@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { i18n } from '@/i18n';
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -11,16 +12,16 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-16">
           <div className="text-xl sm:text-2xl font-bold text-primary-700">
             <img src="logosharlez.svg" alt="logo" />
-            <span>SHARLEZ.KZ</span>
+            <span>{i18n.siteName}</span>
           </div>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex space-x-8">
-            <a href="#about" className="text-gray-700 hover:text-primary-600 transition">О себе</a>
-            <a href="#services" className="text-gray-700 hover:text-primary-600 transition">Услуги</a>
-            <a href="#blog" className="text-gray-700 hover:text-primary-600 transition">Кейсы</a>
-            <a href="#reviews" className="text-gray-700 hover:text-primary-600 transition">Отзывы</a>
-            <a href="#contacts" className="text-gray-700 hover:text-primary-600 transition">Контакты</a>
+            <a href="#about" className="text-gray-700 hover:text-primary-600 transition">{i18n.nav.about}</a>
+            <a href="#services" className="text-gray-700 hover:text-primary-600 transition">{i18n.nav.services}</a>
+            <a href="#blog" className="text-gray-700 hover:text-primary-600 transition">{i18n.nav.cases}</a>
+            <a href="#reviews" className="text-gray-700 hover:text-primary-600 transition">{i18n.nav.reviews}</a>
+            <a href="#contacts" className="text-gray-700 hover:text-primary-600 transition">{i18n.nav.contacts}</a>
           </div>
 
           {/* Desktop CTA Button */}
@@ -28,7 +29,7 @@ export default function Navigation() {
             href="#consultation"
             className="hidden md:inline-block bg-primary-600 text-white px-6 py-2 rounded-lg hover:bg-primary-700 transition"
           >
-            Консультация
+            {i18n.nav.consultation}
           </a>
 
           {/* Mobile Menu Button */}
@@ -56,42 +57,42 @@ export default function Navigation() {
               onClick={() => setMobileMenuOpen(false)}
               className="block px-3 py-2 rounded-md text-gray-700 hover:text-primary-600 hover:bg-gray-50 transition"
             >
-              О себе
+              {i18n.nav.about}
             </a>
             <a
               href="#services"
               onClick={() => setMobileMenuOpen(false)}
               className="block px-3 py-2 rounded-md text-gray-700 hover:text-primary-600 hover:bg-gray-50 transition"
             >
-              Услуги
+              {i18n.nav.services}
             </a>
             <a
               href="#blog"
               onClick={() => setMobileMenuOpen(false)}
               className="block px-3 py-2 rounded-md text-gray-700 hover:text-primary-600 hover:bg-gray-50 transition"
             >
-              Кейсы
+              {i18n.nav.cases}
             </a>
             <a
               href="#reviews"
               onClick={() => setMobileMenuOpen(false)}
               className="block px-3 py-2 rounded-md text-gray-700 hover:text-primary-600 hover:bg-gray-50 transition"
             >
-              Отзывы
+              {i18n.nav.reviews}
             </a>
             <a
               href="#contacts"
               onClick={() => setMobileMenuOpen(false)}
               className="block px-3 py-2 rounded-md text-gray-700 hover:text-primary-600 hover:bg-gray-50 transition"
             >
-              Контакты
+              {i18n.nav.contacts}
             </a>
             <a
               href="#consultation"
               onClick={() => setMobileMenuOpen(false)}
               className="block px-3 py-2 rounded-md bg-primary-600 text-white hover:bg-primary-700 transition text-center font-semibold mt-2"
             >
-              Консультация
+              {i18n.nav.consultation}
             </a>
           </div>
         </div>

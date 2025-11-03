@@ -1,48 +1,47 @@
+import { i18n } from '@/i18n';
+
 export default function AboutSection() {
   return (
     <section id="about" className="py-12 sm:py-16 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-8 md:gap-12">
           <div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-4 sm:mb-6">О себе</h2>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-4 sm:mb-6">{i18n.about.title}</h2>
             <p className="text-base sm:text-lg text-gray-700 mb-3 sm:mb-4">
-              Здравствуйте! Я Шарлез Абдуллаев, адвокат с 15-летним стажем. Специализируюсь на
-              уголовных и гражданских делах, корпоративных спорах и семейном праве.
+              {i18n.about.paragraph1}
             </p>
             <p className="text-base sm:text-lg text-gray-700 mb-3 sm:mb-4">
-              За годы практики успешно представил интересы более 500 клиентов в судах всех инстанций.
-              Моя задача — защитить ваши права и добиться справедливости законными методами.
+              {i18n.about.paragraph2}
             </p>
             <p className="text-base sm:text-lg text-gray-700 mb-6">
-              Работаю по принципу индивидуального подхода: каждое дело уникально и требует
-              детального изучения всех обстоятельств.
+              {i18n.about.paragraph3}
             </p>
           </div>
           <div>
             <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4 sm:mb-6">
-              Образование и квалификация
+              {i18n.about.educationTitle}
             </h3>
             <div className="space-y-4 sm:space-y-6">
               <div className="border-l-4 border-primary-600 pl-4 sm:pl-6">
                 <h4 className="text-lg sm:text-xl font-semibold text-gray-900">
-                  Казахский Национальный Университет им. аль-Фараби
+                  {i18n.about.education.university}
                 </h4>
                 <p className="text-sm sm:text-base text-gray-600">
-                  Юридический факультет, специальность "Юриспруденция"
+                  {i18n.about.education.universityDesc}
                 </p>
-                <p className="text-xs sm:text-sm text-gray-500">2005-2010</p>
+                <p className="text-xs sm:text-sm text-gray-500">{i18n.about.education.universityYears}</p>
               </div>
               <div className="border-l-4 border-primary-600 pl-4 sm:pl-6">
-                <h4 className="text-lg sm:text-xl font-semibold text-gray-900">Адвокатская лицензия</h4>
-                <p className="text-sm sm:text-base text-gray-600">Коллегия адвокатов города Алматы</p>
-                <p className="text-xs sm:text-sm text-gray-500">С 2010 года</p>
+                <h4 className="text-lg sm:text-xl font-semibold text-gray-900">{i18n.about.education.license}</h4>
+                <p className="text-sm sm:text-base text-gray-600">{i18n.about.education.licenseDesc}</p>
+                <p className="text-xs sm:text-sm text-gray-500">{i18n.about.education.licenseSince}</p>
               </div>
               <div className="border-l-4 border-primary-600 pl-4 sm:pl-6">
-                <h4 className="text-lg sm:text-xl font-semibold text-gray-900">Повышение квалификации</h4>
+                <h4 className="text-lg sm:text-xl font-semibold text-gray-900">{i18n.about.education.advanced}</h4>
                 <p className="text-sm sm:text-base text-gray-600">
-                  Московская государственная юридическая академия
+                  {i18n.about.education.advancedDesc}
                 </p>
-                <p className="text-xs sm:text-sm text-gray-500">2018</p>
+                <p className="text-xs sm:text-sm text-gray-500">{i18n.about.education.advancedYear}</p>
               </div>
             </div>
           </div>
@@ -50,20 +49,28 @@ export default function AboutSection() {
 
         <div className="mt-12 sm:mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 text-center">
           <div className="bg-primary-50 rounded-xl p-4 sm:p-6">
-            <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-700 mb-1 sm:mb-2">15+</div>
-            <div className="text-sm sm:text-base text-gray-600">лет опыта</div>
+            <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-700 mb-1 sm:mb-2">
+              {i18n.about.stats.experienceYears}
+            </div>
+            <div className="text-sm sm:text-base text-gray-600">{i18n.about.stats.experienceLabel}</div>
           </div>
           <div className="bg-primary-50 rounded-xl p-4 sm:p-6">
-            <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-700 mb-1 sm:mb-2">500+</div>
-            <div className="text-sm sm:text-base text-gray-600">клиентов</div>
+            <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-700 mb-1 sm:mb-2">
+              {i18n.about.stats.clients}
+            </div>
+            <div className="text-sm sm:text-base text-gray-600">{i18n.about.stats.clientsLabel}</div>
           </div>
           <div className="bg-primary-50 rounded-xl p-4 sm:p-6">
-            <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-700 mb-1 sm:mb-2">200+</div>
-            <div className="text-sm sm:text-base text-gray-600">выигранных дел</div>
+            <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-700 mb-1 sm:mb-2">
+              {i18n.about.stats.wonCases}
+            </div>
+            <div className="text-sm sm:text-base text-gray-600">{i18n.about.stats.wonCasesLabel}</div>
           </div>
           <div className="bg-primary-50 rounded-xl p-4 sm:p-6">
-            <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-700 mb-1 sm:mb-2">92%</div>
-            <div className="text-sm sm:text-base text-gray-600">успешных кейсов</div>
+            <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-700 mb-1 sm:mb-2">
+              {i18n.about.stats.successRate}
+            </div>
+            <div className="text-sm sm:text-base text-gray-600">{i18n.about.stats.successRateLabel}</div>
           </div>
         </div>
       </div>
