@@ -1,93 +1,11 @@
 'use client';
 
 import { useState } from 'react';
-import Image from 'next/image';
+import { blogArticles, reviews, services } from "@/app/data";
 
 export default function Home() {
   const [currentService, setCurrentService] = useState(0);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-
-  const services = [
-    {
-      title: 'Уголовное право',
-      description: 'Защита на всех стадиях уголовного процесса. Опыт работы с делами любой сложности.',
-      icon: '⚖️'
-    },
-    {
-      title: 'Гражданское право',
-      description: 'Сопровождение сделок, споры по договорам, защита прав собственности.',
-      icon: '📋'
-    },
-    {
-      title: 'Семейное право',
-      description: 'Расторжение брака, раздел имущества, алименты, споры о детях.',
-      icon: '👨‍👩‍👧‍👦'
-    },
-    {
-      title: 'Корпоративное право',
-      description: 'Юридическое сопровождение бизнеса, корпоративные споры, M&A сделки.',
-      icon: '🏢'
-    },
-    {
-      title: 'Трудовое право',
-      description: 'Защита прав работников и работодателей, трудовые споры.',
-      icon: '💼'
-    }
-  ];
-
-  const blogArticles = [
-    {
-      title: 'Успешная защита в деле о мошенничестве',
-      date: '15 октября 2024',
-      excerpt: 'Добились полного оправдания клиента по обвинению в мошенничестве в особо крупном размере. Дело рассматривалось в течение 8 месяцев.',
-      image: '/blog1.jpg'
-    },
-    {
-      title: 'Раздел бизнеса после развода',
-      date: '2 октября 2024',
-      excerpt: 'Успешно представили интересы клиента при разделе бизнеса стоимостью 50 млн тенге. Удалось сохранить контрольный пакет.',
-      image: '/blog2.jpg'
-    },
-    {
-      title: 'Взыскание 15 млн тенге по договору поставки',
-      date: '20 сентября 2024',
-      excerpt: 'Выиграли дело о взыскании долга по договору поставки. Клиент получил полную компенсацию + проценты.',
-      image: '/blog3.jpg'
-    }
-  ];
-
-  const reviews = [
-    {
-      name: 'Алмас К.',
-      rating: 5,
-      text: 'Отличный специалист! Помог выиграть сложное дело о взыскании долга. Всегда на связи, объясняет все понятным языком.',
-      date: '28 октября 2024'
-    },
-    {
-      name: 'Динара С.',
-      rating: 5,
-      text: 'Обратилась по вопросу развода и раздела имущества. Все прошло максимально быстро и в мою пользу. Спасибо за профессионализм!',
-      date: '15 октября 2024'
-    },
-    {
-      name: 'Ерлан Б.',
-      rating: 5,
-      text: 'Рекомендую! Помог с корпоративным спором. Грамотный подход, внимание к деталям. Результатом очень доволен.',
-      date: '5 октября 2024'
-    },
-    {
-      name: 'Мадина А.',
-      rating: 5,
-      text: 'Замечательный адвокат! Вела мое дело по трудовому спору. Выиграли суд, получила все компенсации.',
-      date: '22 сентября 2024'
-    },
-    {
-      name: 'Нурлан Т.',
-      rating: 5,
-      text: 'Профессионал своего дела. Помог с уголовным делом, добились прекращения дела. Очень благодарен!',
-      date: '10 сентября 2024'
-    }
-  ];
 
   const nextService = () => {
     setCurrentService((prev) => (prev + 1) % services.length);
@@ -103,7 +21,10 @@ export default function Home() {
       <nav className="fixed top-0 w-full bg-white shadow-md z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
-            <div className="text-xl sm:text-2xl font-bold text-primary-700">SHARLEZ.KZ</div>
+            <div className="text-xl sm:text-2xl font-bold text-primary-700">
+                <img src="logosharlez.svg" alt="logo" />
+                <span>SHARLEZ.KZ</span>
+            </div>
 
             {/* Desktop Navigation */}
             <div className="hidden md:flex space-x-8">
@@ -221,7 +142,7 @@ export default function Home() {
             <div className="relative mt-8 md:mt-0">
               <div className="aspect-[3/4] relative rounded-2xl overflow-hidden shadow-2xl max-w-sm mx-auto md:max-w-none">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary-600 to-primary-800 flex items-center justify-center text-white text-5xl sm:text-6xl">
-                  👨‍⚖️
+                  <img src="main-photo.png" alt="Шарлез Ринат" />
                 </div>
               </div>
             </div>
