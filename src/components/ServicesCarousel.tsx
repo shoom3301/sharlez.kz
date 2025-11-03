@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { services } from '@/app/data';
-import { i18n } from '@/i18n';
+import { i18n } from '@/app/i18n';
 
 export default function ServicesCarousel() {
   const [currentService, setCurrentService] = useState(0);

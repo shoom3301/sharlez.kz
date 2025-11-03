@@ -1,5 +1,5 @@
 import { reviews } from '@/app/data';
-import { i18n } from '@/i18n';
+import { i18n } from '@/app/i18n';
 
 export default function ReviewsSection() {
   return (

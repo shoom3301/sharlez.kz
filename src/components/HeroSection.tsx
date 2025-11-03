@@ -1,8 +1,8 @@
-import { i18n } from '@/i18n';
+import { i18n } from '@/app/i18n';
 
 export default function HeroSection() {
   return (
-    <section className="pt-24 pb-12 sm:pb-16 bg-gradient-to-br from-primary-50 to-white">
+    <section className="hero-section pt-24 pb-12 sm:pb-16 bg-gradient-to-br from-primary-50 to-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
           <div>
