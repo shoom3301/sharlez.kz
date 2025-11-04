@@ -23,7 +23,12 @@
 .navigation__brand {
   font-size: 1.25rem;
   font-weight: 700;
+  font-family: monospace;
   color: #0369a1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
 }
 
 .navigation__links {

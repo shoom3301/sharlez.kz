@@ -13,10 +13,8 @@ export default function Navigation() {
       <div className="navigation__container">
         <div className="navigation__header">
           <div className="navigation__brand">
-              <div>
-                  {LogoSvg}
-                  <span>{i18n.siteName}</span>
-              </div>
+              {LogoSvg}
+              <span>{i18n.siteName}</span>
           </div>
 
           {/* Desktop Navigation */}
