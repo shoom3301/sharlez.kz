@@ -31,7 +31,7 @@ export default function BlogSection() {
           {blogArticles.map((article, index) => (
             <div key={index} className="blog-section__card">
               <div className="blog-section__image">
-                ⚖️
+                <img src={article.image} alt={article.title} />
               </div>
               <div className="blog-section__content">
                 <div className="blog-section__date">{article.date}</div>
@@ -50,7 +50,9 @@ export default function BlogSection() {
       <Modal isOpen={selectedArticle !== null} onClose={closeModal}>
         {selectedArticle !== null && (
           <div className="blog-section__modal-body">
-            <div className="blog-section__modal-icon">⚖️</div>
+            <div className="blog-section__modal-icon">
+              <img src={blogArticles[selectedArticle].image} alt={blogArticles[selectedArticle].title} />
+            </div>
             <div className="blog-section__modal-date">{blogArticles[selectedArticle].date}</div>
             <h3 className="blog-section__modal-title">{blogArticles[selectedArticle].title}</h3>
             <div className="blog-section__modal-content">
