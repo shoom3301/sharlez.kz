@@ -64,8 +64,8 @@ export const i18n = {
   servicesList: {
     title: 'Услуги',
     learnMore: 'Узнать подробнее →',
-    freeConsultation: 'Бесплатная первичная консультация',
-    freeConsultationDesc: 'Позвоните сейчас и получите профессиональную оценку вашей ситуации',
+    profConsultation: 'Профессиональная консультация юриста',
+    profConsultationDesc: 'Позвоните сейчас и получите квалифицированную оценку вашей ситуации',
     signUp: 'Записаться',
   },
 

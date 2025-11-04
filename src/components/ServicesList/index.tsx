@@ -22,9 +22,9 @@ export default function ServicesList() {
           ))}
           <div className="services-list__card services-list__card--special">
             <div className="services-list__icon">📞</div>
-            <h3 className="services-list__card-title">{i18n.servicesList.freeConsultation}</h3>
+            <h3 className="services-list__card-title">{i18n.servicesList.profConsultation}</h3>
             <p className="services-list__description">
-              {i18n.servicesList.freeConsultationDesc}
+              {i18n.servicesList.profConsultationDesc}
             </p>
             <a href="#consultation" className="services-list__button">
               {i18n.servicesList.signUp}
