@@ -2,6 +2,14 @@ import { reviews } from '@/app/data';
 import { i18n } from '@/app/i18n';
 import './styles.css';
 
+const MAX_LENGTH = 220;
+const getTrimmedText = (text: string) => {
+    if (text.length <= MAX_LENGTH) {
+        return text;
+    }
+    return text.slice(0, MAX_LENGTH) + '...';
+};
+
 export default function ReviewsSection() {
   return (
     <section id="reviews" className="reviews-section">
@@ -26,8 +34,23 @@ export default function ReviewsSection() {
                   </div>
                 </div>
               </div>
-              <p className="reviews-section__text">{review.text}</p>
-              <div className="reviews-section__date">{review.date}</div>
+              <p className="reviews-section__text">
+                {getTrimmedText(review.text)}
+              </p>
+              <div className="reviews-section__footer">
+                <div className="reviews-section__date">{review.date}</div>
+                {review.link && (
+                  <a
+                    href={review.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="reviews-section__link"
+                  >
+                      <span>{i18n.reviews.readMore}</span>
+                    <img src="/2gis.png" alt="2GIS" className="reviews-section__link-logo" />
+                  </a>
+                )}
+              </div>
             </div>
           ))}
         </div>
@@ -40,7 +63,7 @@ export default function ReviewsSection() {
             className="reviews-section__2gis-link"
           >
             <span>{i18n.reviews.allReviews}</span>
-            <img src="/2gis.png" alt="2GIS" className="reviews-section__2gis-logo" />
+              <img src="/2gis.png" alt="2GIS" className="reviews-section__2gis-logo" />
             <svg className="reviews-section__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
               <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
