@@ -1,4 +1,5 @@
 import { i18n } from '@/app/i18n';
+import CTAButton from '@/components/CTAButton';
 import './styles.css';
 
 export default function HeroSection() {
@@ -17,12 +18,12 @@ export default function HeroSection() {
               {i18n.hero.experience}
             </p>
             <div className="hero-section__buttons">
-              <a
-                href="#consultation"
+              <CTAButton
+                message={i18n.whatsapp.hero}
                 className="hero-section__button hero-section__button--primary"
               >
                 {i18n.hero.getConsultation}
-              </a>
+              </CTAButton>
               <a
                 href="#contacts"
                 className="hero-section__button hero-section__button--secondary"

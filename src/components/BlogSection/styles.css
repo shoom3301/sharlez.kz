@@ -209,19 +209,6 @@
 .blog-section__modal-button {
   display: block;
   width: 100%;
-  background-color: #d4af37;
-  color: white;
-  padding: 0.875rem 1.5rem;
-  border-radius: 0.5rem;
-  font-weight: 600;
-  text-align: center;
-  transition: background-color 0.2s;
-  text-decoration: none;
-  font-size: 1rem;
-}
-
-.blog-section__modal-button:hover {
-  background-color: #c5a028;
 }
 
 /* Medium screens (768px and up) */
@@ -254,10 +241,5 @@
     font-size: 1.25rem;
     margin-top: 2rem;
     margin-bottom: 1rem;
-  }
-
-  .blog-section__modal-button {
-    padding: 1rem 2rem;
-    font-size: 1.125rem;
   }
 }

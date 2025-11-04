@@ -130,6 +130,18 @@ export const i18n = {
     contactsTitle: 'Контакты',
     copyright: '© 2024 Sharlez.kz. Все права защищены.',
   },
+
+  // WhatsApp Messages
+  whatsapp: {
+    base: 'Здравствуйте! Пишу с сайта sharlez.kz.',
+    hero: 'Здравствуйте! Пишу с сайта sharlez.kz. Хочу получить консультацию.',
+    consultation: 'Здравствуйте! Пишу с сайта sharlez.kz. Хочу записаться на консультацию.',
+    freeConsultation: 'Здравствуйте! Пишу с сайта sharlez.kz. Хочу получить бесплатную консультацию.',
+    serviceModal: (serviceTitle: string) =>
+      `Здравствуйте! Пишу с сайта sharlez.kz. Интересует услуга: ${serviceTitle}`,
+    blogModal: (articleTitle: string) =>
+      `Здравствуйте! Пишу с сайта sharlez.kz. Прочитал статью "${articleTitle}". Хочу получить консультацию.`,
+  },
 } as const;
 
 export type I18n = typeof i18n;

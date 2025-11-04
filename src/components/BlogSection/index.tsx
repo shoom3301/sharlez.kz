@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { blogArticles } from '@/app/data';
 import { i18n } from '@/app/i18n';
 import Modal from '@/components/Modal';
+import CTAButton from '@/components/CTAButton';
 import './styles.css';
 
 export default function BlogSection() {
@@ -60,9 +61,12 @@ export default function BlogSection() {
                 return <p key={i}>{line}</p>;
               })}
             </div>
-            <a href="#consultation" className="blog-section__modal-button" onClick={closeModal}>
+            <CTAButton
+              message={i18n.whatsapp.blogModal(blogArticles[selectedArticle].title)}
+              className="blog-section__modal-button"
+            >
               Записаться на консультацию
-            </a>
+            </CTAButton>
           </div>
         )}
       </Modal>

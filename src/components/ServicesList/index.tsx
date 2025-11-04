@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { services } from '@/app/data';
 import { i18n } from '@/app/i18n';
 import Modal from '@/components/Modal';
+import CTAButton from '@/components/CTAButton';
 import './styles.css';
 
 export default function ServicesList() {
@@ -43,9 +44,12 @@ export default function ServicesList() {
             <p className="services-list__description">
               {i18n.servicesList.profConsultationDesc}
             </p>
-            <a href="#consultation" className="services-list__button">
+            <CTAButton
+              message={i18n.whatsapp.freeConsultation}
+              className="services-list__button"
+            >
               {i18n.servicesList.signUp}
-            </a>
+            </CTAButton>
           </div>
         </div>
       </div>
@@ -61,9 +65,12 @@ export default function ServicesList() {
                 <p key={i}>{line}</p>
               ))}
             </div>
-            <a href="#consultation" className="services-list__modal-button" onClick={closeModal}>
+            <CTAButton
+              message={i18n.whatsapp.serviceModal(services[selectedService].title)}
+              className="services-list__modal-button"
+            >
               Записаться на консультацию
-            </a>
+            </CTAButton>
           </div>
         )}
       </Modal>

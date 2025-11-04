@@ -1,4 +1,5 @@
 import { i18n } from '@/app/i18n';
+import CTAButton from '@/components/CTAButton';
 import './styles.css';
 
 export default function ConsultationCTA() {
@@ -34,12 +35,12 @@ export default function ConsultationCTA() {
               <span>{i18n.consultationCTA.benefits.answers}</span>
             </li>
           </ul>
-          <a
-            href="#contacts"
+          <CTAButton
+            message={i18n.whatsapp.consultation}
             className="consultation-cta__button"
           >
             {i18n.consultationCTA.signUp}
-          </a>
+          </CTAButton>
         </div>
         <p className="consultation-cta__note">
           {i18n.consultationCTA.note}
