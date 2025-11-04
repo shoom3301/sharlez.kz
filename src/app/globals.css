@@ -1,21 +1,21 @@
 :root {
   --background: #ffffff;
-  --foreground: #171717;
-  --primary-50: #f0f9ff;
-  --primary-600: #0284c7;
-  --primary-700: #0369a1;
-  --primary-800: #075985;
-  --primary-900: #0c4a6e;
-  --gold-500: #d4af37;
-  --gold-600: #c5a028;
+  --foreground: #181c1f;
+  --primary-50: #f5f1eb;
+  --primary-600: #c3a072;
+  --primary-700: #b08f5f;
+  --primary-800: #9d7e4c;
+  --primary-900: #8a6d39;
+  --gold-500: #c3a072;
+  --gold-600: #b08f5f;
   --gray-50: #f9fafb;
   --gray-100: #f3f4f6;
   --gray-400: #9ca3af;
   --gray-500: #6b7280;
-  --gray-600: #4b5563;
-  --gray-700: #374151;
-  --gray-800: #1f2937;
-  --gray-900: #111827;
+  --gray-600: #3e3937;
+  --gray-700: #2d2726;
+  --gray-800: #1f1b1a;
+  --gray-900: #181c1f;
 }
 
 * {

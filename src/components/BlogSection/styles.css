@@ -13,13 +13,13 @@
   font-size: 1.5rem;
   font-weight: 700;
   text-align: center;
-  color: #111827;
+  color: #181c1f;
   margin-bottom: 0.75rem;
 }
 
 .blog-section__subtitle {
   text-align: center;
-  color: #4b5563;
+  color: #3e3937;
   margin-bottom: 2rem;
   font-size: 1rem;
 }
@@ -43,12 +43,18 @@
 
 .blog-section__image {
   aspect-ratio: 16/9;
-  background: linear-gradient(to bottom right, #0284c7, #0c4a6e);
+  background: linear-gradient(to bottom right, #c3a072, #8a6d39);
   display: flex;
   align-items: center;
   justify-content: center;
   color: white;
   font-size: 1.875rem;
+}
+
+.blog-section__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .blog-section__content {
@@ -64,18 +70,18 @@
 .blog-section__article-title {
   font-size: 1.125rem;
   font-weight: 700;
-  color: #111827;
+  color: #181c1f;
   margin-bottom: 0.5rem;
 }
 
 .blog-section__excerpt {
   font-size: 0.875rem;
-  color: #4b5563;
+  color: #3e3937;
   margin-bottom: 0.75rem;
 }
 
 .blog-section__read-more {
-  color: #0284c7;
+  color: #c3a072;
   font-weight: 600;
   transition: color 0.2s;
   background: none;
@@ -86,7 +92,7 @@
 }
 
 .blog-section__read-more:hover {
-  color: #0369a1;
+  color: #b08f5f;
 }
 
 /* Small screens (640px and up) */
@@ -161,6 +167,18 @@
   font-size: 3rem;
   text-align: center;
   margin-bottom: 0.75rem;
+  width: 100%;
+  max-width: 300px;
+  height: 200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.blog-section__modal-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.5rem;
 }
 
 .blog-section__modal-date {
@@ -173,14 +191,14 @@
 .blog-section__modal-title {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #111827;
+  color: #181c1f;
   margin-bottom: 1.5rem;
   text-align: center;
   padding-right: 2rem;
 }
 
 .blog-section__modal-content {
-  color: #374151;
+  color: #3e3937;
   font-size: 0.9375rem;
   line-height: 1.7;
   margin-bottom: 1.5rem;
@@ -197,7 +215,7 @@
 .blog-section__modal-heading {
   font-size: 1.125rem;
   font-weight: 700;
-  color: #111827;
+  color: #181c1f;
   margin-top: 1.5rem;
   margin-bottom: 0.75rem;
 }

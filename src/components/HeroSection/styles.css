@@ -1,7 +1,7 @@
 .hero-section {
   padding-top: 6rem;
   padding-bottom: 3rem;
-  background: linear-gradient(to bottom right, #f0f9ff, white);
+  background: linear-gradient(to bottom right, #f5f1eb, white);
 }
 
 .hero-section__container {
@@ -19,19 +19,19 @@
 .hero-section__title {
   font-size: 1.875rem;
   font-weight: 700;
-  color: #111827;
+  color: #181c1f;
   margin-bottom: 1rem;
 }
 
 .hero-section__subtitle {
   font-size: 1.125rem;
-  color: #0284c7;
+  color: #c3a072;
   margin-bottom: 0.75rem;
 }
 
 .hero-section__description {
   font-size: 1rem;
-  color: #4b5563;
+  color: #3e3937;
   margin-bottom: 1.5rem;
 }
 
@@ -56,13 +56,13 @@
 }
 
 .hero-section__button--secondary {
-  border: 2px solid #0284c7;
-  color: #0284c7;
+  border: 2px solid #c3a072;
+  color: #c3a072;
   background-color: transparent;
 }
 
 .hero-section__button--secondary:hover {
-  background-color: #f0f9ff;
+  background-color: #f5f1eb;
 }
 
 .hero-section__image-wrapper {
@@ -82,7 +82,7 @@
 .hero-section__image-gradient {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom right, #0284c7, #0c4a6e);
+  background: linear-gradient(to bottom right, #c3a072, #8a6d39);
   display: flex;
   align-items: center;
   justify-content: center;

@@ -13,7 +13,7 @@
   font-size: 1.5rem;
   font-weight: 700;
   text-align: center;
-  color: #111827;
+  color: #181c1f;
   margin-bottom: 2rem;
 }
 
@@ -25,7 +25,7 @@
 .contacts-section__subtitle {
   font-size: 1.25rem;
   font-weight: 700;
-  color: #111827;
+  color: #181c1f;
   margin-bottom: 1rem;
 }
 
@@ -39,19 +39,19 @@
   display: flex;
   align-items: center;
   font-size: 1rem;
-  color: #374151;
+  color: #3e3937;
   transition: color 0.2s;
   text-decoration: none;
 }
 
 .contacts-section__method:hover {
-  color: #0284c7;
+  color: #c3a072;
 }
 
 .contacts-section__icon-wrapper {
   width: 2.5rem;
   height: 2.5rem;
-  background-color: #dbeafe;
+  background-color: #f5f1eb;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -97,30 +97,30 @@
 }
 
 .contacts-section__day {
-  color: #374151;
+  color: #3e3937;
 }
 
 .contacts-section__time {
   font-weight: 600;
-  color: #111827;
+  color: #181c1f;
 }
 
 .contacts-section__address-card {
-  background-color: #f0f9ff;
+  background-color: #f5f1eb;
   border-radius: 0.75rem;
   padding: 1rem;
 }
 
 .contacts-section__address {
   font-size: 0.875rem;
-  color: #374151;
+  color: #3e3937;
   margin-bottom: 0.75rem;
   white-space: pre-line;
 }
 
 .contacts-section__appointment-note {
   font-size: 0.75rem;
-  color: #4b5563;
+  color: #3e3937;
 }
 
 /* Small screens (640px and up) */

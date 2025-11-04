@@ -1,6 +1,6 @@
 .services-carousel {
   padding: 3rem 0;
-  background-color: #0369a1;
+  background-color: #181c1f;
 }
 
 .services-carousel__container {
@@ -38,13 +38,13 @@
 .services-carousel__service-title {
   font-size: 1.25rem;
   font-weight: 700;
-  color: #111827;
+  color: #181c1f;
   margin-bottom: 0.75rem;
 }
 
 .services-carousel__description {
   font-size: 1rem;
-  color: #4b5563;
+  color: #3e3937;
   max-width: 42rem;
   margin: 0 auto;
 }

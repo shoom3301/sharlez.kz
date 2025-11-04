@@ -17,13 +17,13 @@
 .about-section__title {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #111827;
+  color: #181c1f;
   margin-bottom: 1rem;
 }
 
 .about-section__paragraph {
   font-size: 1rem;
-  color: #374151;
+  color: #3e3937;
   margin-bottom: 0.75rem;
 }
 
@@ -34,7 +34,7 @@
 .about-section__subtitle {
   font-size: 1.25rem;
   font-weight: 700;
-  color: #111827;
+  color: #181c1f;
   margin-bottom: 1rem;
 }
 
@@ -45,19 +45,19 @@
 }
 
 .about-section__education-item {
-  border-left: 4px solid #0284c7;
+  border-left: 4px solid #c3a072;
   padding-left: 1rem;
 }
 
 .about-section__education-title {
   font-size: 1.125rem;
   font-weight: 600;
-  color: #111827;
+  color: #181c1f;
 }
 
 .about-section__education-desc {
   font-size: 0.875rem;
-  color: #4b5563;
+  color: #3e3937;
 }
 
 .about-section__education-years {
@@ -74,7 +74,7 @@
 }
 
 .about-section__stat-card {
-  background-color: #f0f9ff;
+  background-color: #f5f1eb;
   border-radius: 0.75rem;
   padding: 1rem;
 }
@@ -82,13 +82,13 @@
 .about-section__stat-value {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #0369a1;
+  color: #c3a072;
   margin-bottom: 0.25rem;
 }
 
 .about-section__stat-label {
   font-size: 0.875rem;
-  color: #4b5563;
+  color: #3e3937;
 }
 
 /* Small screens (640px and up) */

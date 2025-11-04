@@ -1,6 +1,6 @@
 .consultation-cta {
   padding: 3rem 0;
-  background: linear-gradient(to bottom right, #0369a1, #0c4a6e);
+  background: linear-gradient(to bottom right, #c3a072, #8a6d39);
 }
 
 .consultation-cta__container {
@@ -19,7 +19,7 @@
 
 .consultation-cta__subtitle {
   font-size: 1rem;
-  color: #dbeafe;
+  color: #f5f1eb;
   margin-bottom: 1.5rem;
 }
 
@@ -39,13 +39,13 @@
 .consultation-cta__price {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #111827;
+  color: #181c1f;
   margin-bottom: 1rem;
 }
 
 .consultation-cta__benefits {
   text-align: left;
-  color: #374151;
+  color: #3e3937;
   list-style: none;
   padding: 0;
   margin: 0 auto 1.5rem;
@@ -77,7 +77,7 @@
 
 .consultation-cta__note {
   font-size: 0.875rem;
-  color: #dbeafe;
+  color: #f5f1eb;
 }
 
 /* Small screens (640px and up) */

@@ -1,5 +1,5 @@
 .footer {
-  background-color: #111827;
+  background-color: #181c1f;
   color: white;
   padding: 2rem 0;
 }
@@ -68,7 +68,7 @@
 }
 
 .footer__copyright {
-  border-top: 1px solid #1f2937;
+  border-top: 1px solid #3e3937;
   padding-top: 1.5rem;
   text-align: center;
   font-size: 0.875rem;
