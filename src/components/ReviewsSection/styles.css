@@ -41,6 +41,16 @@
   box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
 }
 
+.reviews-section__card--special {
+  background: linear-gradient(to bottom right, #0284c7, #0c4a6e);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
 .reviews-section__header {
   display: flex;
   align-items: center;
@@ -118,38 +128,55 @@
   width: auto;
 }
 
-.reviews-section__link-container {
-  display: flex;
-  justify-content: center;
-  margin-top: 2rem;
+.reviews-section__special-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
 }
 
-.reviews-section__2gis-link {
+.reviews-section__special-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 0.75rem;
+}
+
+.reviews-section__special-title:hover {
+    text-decoration: underline;
+}
+
+.reviews-section__special-description {
+  font-size: 0.875rem;
+  color: white;
+  margin-bottom: 1.25rem;
+  opacity: 0.95;
+}
+
+.reviews-section__special-button {
   display: inline-flex;
   align-items: center;
-  gap: 0.75rem;
-  padding: 0.875rem 1.5rem;
+  gap: 0.5rem;
+  padding: 0.2rem 0.5rem;
   background-color: white;
-  border: 2px solid #0284c7;
   border-radius: 0.5rem;
-  color: #0284c7;
+  color: #0369a1;
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 0.875rem;
   text-decoration: none;
   transition: all 0.2s;
-  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-left: 5px;
+  position: relative;
+  top: 2px;
 }
 
-.reviews-section__2gis-link:hover {
-  background-color: #f0f9ff;
-  border-color: #0369a1;
-  color: #0369a1;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+.reviews-section__special-button:hover {
+  background-color: #f3f4f6;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
   transform: translateY(-2px);
 }
 
 .reviews-section__2gis-logo {
-  height: 1rem;
+  height: 0.875rem;
   width: auto;
 }
 
@@ -157,7 +184,7 @@
   transition: transform 0.2s;
 }
 
-.reviews-section__2gis-link:hover .reviews-section__arrow {
+.reviews-section__special-button:hover .reviews-section__arrow {
   transform: translateX(4px);
 }
 
@@ -229,17 +256,29 @@
     height: 1rem;
   }
 
-  .reviews-section__link-container {
-    margin-top: 2.5rem;
+  .reviews-section__special-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
   }
 
-  .reviews-section__2gis-link {
-    padding: 1rem 2rem;
-    font-size: 1.125rem;
+  .reviews-section__special-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .reviews-section__special-description {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .reviews-section__special-button {
+    padding: 0.2rem 0.5rem;
+    font-size: 1rem;
+    gap: 0.625rem;
   }
 
   .reviews-section__2gis-logo {
-    height: 1.75rem;
+    height: 1rem;
   }
 }
 

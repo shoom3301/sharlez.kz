@@ -53,20 +53,18 @@ export default function ReviewsSection() {
               </div>
             </div>
           ))}
-        </div>
-
-        <div className="reviews-section__link-container">
-          <a
-            href="https://2gis.kz/almaty/firm/70000001034734854/tab/reviews"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="reviews-section__2gis-link"
-          >
-            <span>{i18n.reviews.allReviews}</span>
-              <img src="/2gis.png" alt="2GIS" className="reviews-section__2gis-logo" />
-            <svg className="reviews-section__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
-              <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-            </svg>
+          <a href="https://2gis.kz/almaty/firm/70000001034734854/tab/reviews"
+               target="_blank"
+               rel="noopener noreferrer"
+               className="reviews-section__card reviews-section__card--special">
+            <div className="reviews-section__special-icon">⭐</div>
+            <h3 className="reviews-section__special-title">{i18n.reviews.allReviewsCardTitle}</h3>
+            <p className="reviews-section__special-description">
+              <span>{i18n.reviews.allReviewsCardDescription}</span>
+              <span className="reviews-section__special-button">
+                  <img src="/2gis.png" alt="2GIS" className="reviews-section__2gis-logo" />
+              </span>
+            </p>
           </a>
         </div>
       </div>

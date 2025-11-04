@@ -82,6 +82,9 @@ export const i18n = {
     subtitle: 'Что говорят обо мне мои клиенты',
     allReviews: 'Смотреть все отзывы на',
     readMore: 'Читать на',
+    allReviewsCardTitle: 'Больше отзывов',
+    allReviewsCardDescription: 'Реальные истории и отзывы от реальных людей читайте на',
+    allReviewsButton: 'Смотреть все отзывы',
   },
 
   // Consultation CTA
