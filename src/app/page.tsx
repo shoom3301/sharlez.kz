@@ -8,10 +8,11 @@ import ReviewsSection from '@/components/ReviewsSection';
 import ConsultationCTA from '@/components/ConsultationCTA';
 import ContactsSection from '@/components/ContactsSection';
 import Footer from '@/components/Footer';
+import './page.css';
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="page">
       <Navigation />
       <HeroSection />
       <ServicesCarousel />

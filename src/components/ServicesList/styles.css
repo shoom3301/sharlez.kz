@@ -1,0 +1,154 @@
+.services-list {
+  padding: 3rem 0;
+  background-color: #f9fafb;
+}
+
+.services-list__container {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.services-list__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  color: #111827;
+  margin-bottom: 2rem;
+}
+
+.services-list__grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.services-list__card {
+  background-color: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+  transition: box-shadow 0.2s;
+}
+
+.services-list__card:hover {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.services-list__card--special {
+  background: linear-gradient(to bottom right, #0284c7, #0c4a6e);
+  color: white;
+}
+
+.services-list__icon {
+  font-size: 2.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.services-list__card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+.services-list__card--special .services-list__card-title {
+  color: white;
+}
+
+.services-list__description {
+  font-size: 0.875rem;
+  color: #4b5563;
+  margin-bottom: 1rem;
+}
+
+.services-list__card--special .services-list__description {
+  color: white;
+}
+
+.services-list__link {
+  color: #0284c7;
+  font-weight: 600;
+  transition: color 0.2s;
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.services-list__link:hover {
+  color: #0369a1;
+}
+
+.services-list__button {
+  display: inline-block;
+  background-color: white;
+  color: #0369a1;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.services-list__button:hover {
+  background-color: #f3f4f6;
+}
+
+/* Small screens (640px and up) */
+@media (min-width: 640px) {
+  .services-list {
+    padding: 4rem 0;
+  }
+
+  .services-list__container {
+    padding: 0 1.5rem;
+  }
+
+  .services-list__title {
+    font-size: 1.875rem;
+    margin-bottom: 3rem;
+  }
+
+  .services-list__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .services-list__card {
+    padding: 2rem;
+  }
+
+  .services-list__icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .services-list__card-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .services-list__description {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .services-list__link,
+  .services-list__button {
+    font-size: 1rem;
+  }
+}
+
+/* Large screens (1024px and up) */
+@media (min-width: 1024px) {
+  .services-list__container {
+    padding: 0 2rem;
+  }
+
+  .services-list__title {
+    font-size: 2.25rem;
+  }
+
+  .services-list__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

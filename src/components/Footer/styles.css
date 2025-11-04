@@ -1,0 +1,131 @@
+.footer {
+  background-color: #111827;
+  color: white;
+  padding: 2rem 0;
+}
+
+.footer__container {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.footer__grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.footer__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.footer__description {
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.footer__section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer__link {
+  display: block;
+  font-size: 0.875rem;
+  color: #9ca3af;
+  transition: color 0.2s;
+  text-decoration: none;
+}
+
+.footer__link:hover {
+  color: white;
+}
+
+.footer__contacts {
+  font-size: 0.875rem;
+  color: #9ca3af;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer__email {
+  word-break: break-all;
+}
+
+.footer__address {
+  white-space: pre-line;
+}
+
+.footer__copyright {
+  border-top: 1px solid #1f2937;
+  padding-top: 1.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+/* Small screens (640px and up) */
+@media (min-width: 640px) {
+  .footer {
+    padding: 3rem 0;
+  }
+
+  .footer__container {
+    padding: 0 1.5rem;
+  }
+
+  .footer__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .footer__title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .footer__description {
+    font-size: 1rem;
+  }
+
+  .footer__section-title {
+    font-size: 1.125rem;
+    margin-bottom: 1rem;
+  }
+
+  .footer__links,
+  .footer__contacts {
+    font-size: 1rem;
+  }
+
+  .footer__copyright {
+    padding-top: 2rem;
+    font-size: 1rem;
+  }
+}
+
+/* Medium screens (768px and up) */
+@media (min-width: 768px) {
+  .footer__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Large screens (1024px and up) */
+@media (min-width: 1024px) {
+  .footer__container {
+    padding: 0 2rem;
+  }
+}
