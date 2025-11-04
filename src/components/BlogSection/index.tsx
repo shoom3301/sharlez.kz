@@ -1,8 +1,22 @@
+'use client';
+
+import { useState } from 'react';
 import { blogArticles } from '@/app/data';
 import { i18n } from '@/app/i18n';
+import Modal from '@/components/Modal';
 import './styles.css';
 
 export default function BlogSection() {
+  const [selectedArticle, setSelectedArticle] = useState<number | null>(null);
+
+  const openModal = (index: number) => {
+    setSelectedArticle(index);
+  };
+
+  const closeModal = () => {
+    setSelectedArticle(null);
+  };
+
   return (
     <section id="blog" className="blog-section">
       <div className="blog-section__container">
@@ -22,7 +36,7 @@ export default function BlogSection() {
                 <div className="blog-section__date">{article.date}</div>
                 <h3 className="blog-section__article-title">{article.title}</h3>
                 <p className="blog-section__excerpt">{article.excerpt}</p>
-                <button className="blog-section__read-more">
+                <button onClick={() => openModal(index)} className="blog-section__read-more">
                   {i18n.blog.readMore}
                 </button>
               </div>
@@ -30,6 +44,28 @@ export default function BlogSection() {
           ))}
         </div>
       </div>
+
+      {/* Modal */}
+      <Modal isOpen={selectedArticle !== null} onClose={closeModal}>
+        {selectedArticle !== null && (
+          <div className="blog-section__modal-body">
+            <div className="blog-section__modal-icon">⚖️</div>
+            <div className="blog-section__modal-date">{blogArticles[selectedArticle].date}</div>
+            <h3 className="blog-section__modal-title">{blogArticles[selectedArticle].title}</h3>
+            <div className="blog-section__modal-content">
+              {blogArticles[selectedArticle].fullContent.split('\n').map((line, i) => {
+                if (line.startsWith('**') && line.endsWith('**')) {
+                  return <h4 key={i} className="blog-section__modal-heading">{line.slice(2, -2)}</h4>;
+                }
+                return <p key={i}>{line}</p>;
+              })}
+            </div>
+            <a href="#consultation" className="blog-section__modal-button" onClick={closeModal}>
+              Записаться на консультацию
+            </a>
+          </div>
+        )}
+      </Modal>
     </section>
   );
 }
