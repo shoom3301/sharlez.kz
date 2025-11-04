@@ -7,7 +7,14 @@ export default function HeroSection() {
     <section className="hero-section">
       <div className="hero-section__container">
         <div className="hero-section__grid">
-          <div>
+          <div className="hero-section__image-wrapper">
+            <div className="hero-section__image-container">
+              <div className="hero-section__image-gradient">
+                <img src="main-photo.png" alt={i18n.hero.photoAlt} />
+              </div>
+            </div>
+          </div>
+          <div className="hero-section__content">
             <h1 className="hero-section__title">
               {i18n.hero.name}
             </h1>
@@ -30,13 +37,6 @@ export default function HeroSection() {
               >
                 {i18n.hero.contacts}
               </a>
-            </div>
-          </div>
-          <div className="hero-section__image-wrapper">
-            <div className="hero-section__image-container">
-              <div className="hero-section__image-gradient">
-                <img src="main-photo.png" alt={i18n.hero.photoAlt} />
-              </div>
             </div>
           </div>
         </div>

@@ -67,7 +67,6 @@
 
 .hero-section__image-wrapper {
   position: relative;
-  margin-top: 2rem;
 }
 
 .hero-section__image-container {
@@ -146,7 +145,13 @@
   }
 
   .hero-section__image-wrapper {
-    margin-top: 0;
+    margin-top: 2rem;
+    grid-column: 2;
+  }
+
+  .hero-section__content {
+    grid-column: 1;
+    grid-row: 1;
   }
 
   .hero-section__image-container {
