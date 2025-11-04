@@ -1,6 +1,5 @@
 import Navigation from '@/components/Navigation';
 import HeroSection from '@/components/HeroSection';
-import ServicesCarousel from '@/components/ServicesCarousel';
 import AboutSection from '@/components/AboutSection';
 import ServicesList from '@/components/ServicesList';
 import BlogSection from '@/components/BlogSection';
@@ -15,7 +14,6 @@ export default function Home() {
     <div className="page">
       <Navigation />
       <HeroSection />
-      <ServicesCarousel />
       <AboutSection />
       <ServicesList />
       <BlogSection />
