@@ -88,6 +88,49 @@
   color: #6b7280;
 }
 
+.reviews-section__link-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.reviews-section__2gis-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.5rem;
+  background-color: white;
+  border: 2px solid #0284c7;
+  border-radius: 0.5rem;
+  color: #0284c7;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.2s;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.reviews-section__2gis-link:hover {
+  background-color: #f0f9ff;
+  border-color: #0369a1;
+  color: #0369a1;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.reviews-section__2gis-logo {
+  height: 1rem;
+  width: auto;
+}
+
+.reviews-section__arrow {
+  transition: transform 0.2s;
+}
+
+.reviews-section__2gis-link:hover .reviews-section__arrow {
+  transform: translateX(4px);
+}
+
 /* Small screens (640px and up) */
 @media (min-width: 640px) {
   .reviews-section {
@@ -146,6 +189,19 @@
 
   .reviews-section__date {
     font-size: 0.875rem;
+  }
+
+  .reviews-section__link-container {
+    margin-top: 2.5rem;
+  }
+
+  .reviews-section__2gis-link {
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+  }
+
+  .reviews-section__2gis-logo {
+    height: 1.75rem;
   }
 }
 

@@ -31,6 +31,21 @@ export default function ReviewsSection() {
             </div>
           ))}
         </div>
+
+        <div className="reviews-section__link-container">
+          <a
+            href="https://2gis.kz/almaty/firm/70000001034734854/tab/reviews"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="reviews-section__2gis-link"
+          >
+            <span>{i18n.reviews.allReviews}</span>
+            <img src="/2gis.png" alt="2GIS" className="reviews-section__2gis-logo" />
+            <svg className="reviews-section__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+            </svg>
+          </a>
+        </div>
       </div>
     </section>
   );

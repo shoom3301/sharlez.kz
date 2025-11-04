@@ -80,6 +80,7 @@ export const i18n = {
   reviews: {
     title: 'Отзывы клиентов',
     subtitle: 'Что говорят обо мне мои клиенты',
+    allReviews: 'Смотреть все отзывы на',
   },
 
   // Consultation CTA
