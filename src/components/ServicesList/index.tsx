@@ -1,14 +1,15 @@
 'use client';
 
 import { useState } from 'react';
-import { services } from '@/app/data';
+import { getServices } from '@/app/data';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Modal from '@/components/Modal';
 import CTAButton from '@/components/CTAButton';
 import './styles.css';
 
 export default function ServicesList() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const services = getServices(language);
   const [selectedService, setSelectedService] = useState<number | null>(null);
 
   const openModal = (index: number) => {

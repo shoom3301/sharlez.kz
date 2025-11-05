@@ -1,14 +1,15 @@
 'use client';
 
 import { useState } from 'react';
-import { blogArticles } from '@/app/data';
+import { getBlogArticles } from '@/app/data';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Modal from '@/components/Modal';
 import CTAButton from '@/components/CTAButton';
 import './styles.css';
 
 export default function BlogSection() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const blogArticles = getBlogArticles(language);
   const [selectedArticle, setSelectedArticle] = useState<number | null>(null);
 
   const openModal = (index: number) => {
