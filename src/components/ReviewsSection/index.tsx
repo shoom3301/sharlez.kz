@@ -1,5 +1,7 @@
+'use client';
+
 import { reviews } from '@/app/data';
-import { i18n } from '@/app/i18n';
+import { useLanguage } from '@/contexts/LanguageContext';
 import './styles.css';
 
 const MAX_LENGTH = 220;
@@ -11,14 +13,16 @@ const getTrimmedText = (text: string) => {
 };
 
 export default function ReviewsSection() {
+  const { t } = useLanguage();
+
   return (
     <section id="reviews" className="reviews-section">
       <div className="reviews-section__container">
         <h2 className="reviews-section__title">
-          {i18n.reviews.title}
+          {t.reviews.title}
         </h2>
         <p className="reviews-section__subtitle">
-          {i18n.reviews.subtitle}
+          {t.reviews.subtitle}
         </p>
         <div className="reviews-section__grid">
           {reviews.map((review, index) => (
@@ -46,7 +50,7 @@ export default function ReviewsSection() {
                     rel="noopener noreferrer"
                     className="reviews-section__link"
                   >
-                      <span>{i18n.reviews.readMore}</span>
+                      <span>{t.reviews.readMore}</span>
                     <img src="/2gis.png" alt="2GIS" className="reviews-section__link-logo" />
                   </a>
                 )}
@@ -58,9 +62,9 @@ export default function ReviewsSection() {
                rel="noopener noreferrer"
                className="reviews-section__card reviews-section__card--special">
             <div className="reviews-section__special-icon">⭐</div>
-            <h3 className="reviews-section__special-title">{i18n.reviews.allReviewsCardTitle}</h3>
+            <h3 className="reviews-section__special-title">{t.reviews.allReviewsCardTitle}</h3>
             <p className="reviews-section__special-description">
-              <span>{i18n.reviews.allReviewsCardDescription}</span>
+              <span>{t.reviews.allReviewsCardDescription}</span>
               <span className="reviews-section__special-button">
                   <img src="/2gis.png" alt="2GIS" className="reviews-section__2gis-logo" />
               </span>

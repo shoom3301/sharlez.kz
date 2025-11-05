@@ -1,12 +1,14 @@
 'use client';
 
 import { useState } from 'react';
-import { i18n } from '@/app/i18n';
+import { useLanguage } from '@/contexts/LanguageContext';
 import { LogoSvg } from '@/components/Logo';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
 import './styles.css';
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { t } = useLanguage();
 
   return (
     <nav className="navigation">
@@ -14,25 +16,32 @@ export default function Navigation() {
         <div className="navigation__header">
           <div className="navigation__brand">
               {LogoSvg}
-              <span>{i18n.siteName}</span>
+              <span>{t.siteName}</span>
           </div>
 
           {/* Desktop Navigation */}
           <div className="navigation__links">
-            <a href="#about" className="navigation__link">{i18n.nav.about}</a>
-            <a href="#services" className="navigation__link">{i18n.nav.services}</a>
-            <a href="#blog" className="navigation__link">{i18n.nav.cases}</a>
-            <a href="#reviews" className="navigation__link">{i18n.nav.reviews}</a>
-            <a href="#contacts" className="navigation__link">{i18n.nav.contacts}</a>
+            <a href="#about" className="navigation__link">{t.nav.about}</a>
+            <a href="#services" className="navigation__link">{t.nav.services}</a>
+            <a href="#blog" className="navigation__link">{t.nav.cases}</a>
+            <a href="#reviews" className="navigation__link">{t.nav.reviews}</a>
+            <a href="#contacts" className="navigation__link">{t.nav.contacts}</a>
           </div>
 
-          {/* Desktop CTA Button */}
-          <a
-            href="#consultation"
-            className="navigation__cta"
-          >
-            {i18n.nav.consultation}
-          </a>
+          <div className="navigation__right-bar">
+              {/* Language Switcher - Desktop */}
+              <div className="navigation__language-switcher">
+                  <LanguageSwitcher />
+              </div>
+
+              {/* Desktop CTA Button */}
+              <a
+                  href="#consultation"
+                  className="navigation__cta"
+              >
+                  {t.nav.consultation}
+              </a>
+          </div>
 
           {/* Mobile Menu Button */}
           <button
@@ -59,42 +68,45 @@ export default function Navigation() {
               onClick={() => setMobileMenuOpen(false)}
               className="navigation__mobile-link"
             >
-              {i18n.nav.about}
+              {t.nav.about}
             </a>
             <a
               href="#services"
               onClick={() => setMobileMenuOpen(false)}
               className="navigation__mobile-link"
             >
-              {i18n.nav.services}
+              {t.nav.services}
             </a>
             <a
               href="#blog"
               onClick={() => setMobileMenuOpen(false)}
               className="navigation__mobile-link"
             >
-              {i18n.nav.cases}
+              {t.nav.cases}
             </a>
             <a
               href="#reviews"
               onClick={() => setMobileMenuOpen(false)}
               className="navigation__mobile-link"
             >
-              {i18n.nav.reviews}
+              {t.nav.reviews}
             </a>
             <a
               href="#contacts"
               onClick={() => setMobileMenuOpen(false)}
               className="navigation__mobile-link"
             >
-              {i18n.nav.contacts}
+              {t.nav.contacts}
             </a>
+            <div className="navigation__mobile-language">
+              <LanguageSwitcher />
+            </div>
             <a
               href="#consultation"
               onClick={() => setMobileMenuOpen(false)}
               className="navigation__mobile-cta"
             >
-              {i18n.nav.consultation}
+              {t.nav.consultation}
             </a>
           </div>
         </div>

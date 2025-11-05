@@ -1,48 +1,52 @@
-import { i18n } from '@/app/i18n';
+'use client';
+
+import { useLanguage } from '@/contexts/LanguageContext';
 import './styles.css';
 
 export default function AboutSection() {
+  const { t } = useLanguage();
+
   return (
     <section id="about" className="about-section">
       <div className="about-section__container">
         <div className="about-section__grid">
           <div>
-            <h2 className="about-section__title">{i18n.about.title}</h2>
+            <h2 className="about-section__title">{t.about.title}</h2>
             <p className="about-section__paragraph">
-              {i18n.about.paragraph1}
+              {t.about.paragraph1}
             </p>
             <p className="about-section__paragraph">
-              {i18n.about.paragraph2}
+              {t.about.paragraph2}
             </p>
             <p className="about-section__paragraph about-section__paragraph--last">
-              {i18n.about.paragraph3}
+              {t.about.paragraph3}
             </p>
           </div>
           <div>
             <h3 className="about-section__subtitle">
-              {i18n.about.educationTitle}
+              {t.about.educationTitle}
             </h3>
             <div className="about-section__education">
               <div className="about-section__education-item">
                 <h4 className="about-section__education-title">
-                  {i18n.about.education.university}
+                  {t.about.education.university}
                 </h4>
                 <p className="about-section__education-desc">
-                  {i18n.about.education.universityDesc}
+                  {t.about.education.universityDesc}
                 </p>
-                <p className="about-section__education-years">{i18n.about.education.universityYears}</p>
+                <p className="about-section__education-years">{t.about.education.universityYears}</p>
               </div>
               <div className="about-section__education-item">
-                <h4 className="about-section__education-title">{i18n.about.education.license}</h4>
-                <p className="about-section__education-desc">{i18n.about.education.licenseDesc}</p>
-                <p className="about-section__education-years">{i18n.about.education.licenseSince}</p>
+                <h4 className="about-section__education-title">{t.about.education.license}</h4>
+                <p className="about-section__education-desc">{t.about.education.licenseDesc}</p>
+                <p className="about-section__education-years">{t.about.education.licenseSince}</p>
               </div>
               <div className="about-section__education-item">
-                <h4 className="about-section__education-title">{i18n.about.education.advanced}</h4>
+                <h4 className="about-section__education-title">{t.about.education.advanced}</h4>
                 <p className="about-section__education-desc">
-                  {i18n.about.education.advancedDesc}
+                  {t.about.education.advancedDesc}
                 </p>
-                <p className="about-section__education-years">{i18n.about.education.advancedYear}</p>
+                <p className="about-section__education-years">{t.about.education.advancedYear}</p>
               </div>
             </div>
           </div>
@@ -51,27 +55,27 @@ export default function AboutSection() {
         <div className="about-section__stats">
           <div className="about-section__stat-card">
             <div className="about-section__stat-value">
-              {i18n.about.stats.experienceYears}
+              {t.about.stats.experienceYears}
             </div>
-            <div className="about-section__stat-label">{i18n.about.stats.experienceLabel}</div>
+            <div className="about-section__stat-label">{t.about.stats.experienceLabel}</div>
           </div>
           <div className="about-section__stat-card">
             <div className="about-section__stat-value">
-              {i18n.about.stats.clients}
+              {t.about.stats.clients}
             </div>
-            <div className="about-section__stat-label">{i18n.about.stats.clientsLabel}</div>
+            <div className="about-section__stat-label">{t.about.stats.clientsLabel}</div>
           </div>
           <div className="about-section__stat-card">
             <div className="about-section__stat-value">
-              {i18n.about.stats.wonCases}
+              {t.about.stats.wonCases}
             </div>
-            <div className="about-section__stat-label">{i18n.about.stats.wonCasesLabel}</div>
+            <div className="about-section__stat-label">{t.about.stats.wonCasesLabel}</div>
           </div>
           <div className="about-section__stat-card">
             <div className="about-section__stat-value">
-              {i18n.about.stats.successRate}
+              {t.about.stats.successRate}
             </div>
-            <div className="about-section__stat-label">{i18n.about.stats.successRateLabel}</div>
+            <div className="about-section__stat-label">{t.about.stats.successRateLabel}</div>
           </div>
         </div>
       </div>

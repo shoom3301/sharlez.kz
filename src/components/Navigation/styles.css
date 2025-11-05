@@ -36,6 +36,16 @@
   gap: 2rem;
 }
 
+.navigation__right-bar {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.navigation__language-switcher {
+  display: none;
+}
+
 .navigation__link {
   color: #3e3937;
   transition: color 0.2s;
@@ -124,9 +134,20 @@
   background-color: #b08f5f;
 }
 
+.navigation__mobile-language {
+  display: flex;
+  justify-content: center;
+  padding: 0.5rem 0.75rem;
+}
+
 /* Medium screens (768px and up) */
 @media (min-width: 768px) {
   .navigation__links {
+    display: flex;
+
+  }
+
+  .navigation__language-switcher {
     display: flex;
   }
 
@@ -155,4 +176,20 @@
   .navigation__container {
     padding: 0 2rem;
   }
+}
+
+@media (max-width: 980px) {
+    .navigation__links {
+        gap: 1rem;
+        align-items: center;
+        line-height: 0.9rem;
+    }
+
+    .navigation__brand {
+        font-size: 1rem;
+    }
+
+    .navigation__brand > svg {
+        width: 1.5rem;
+    }
 }

@@ -2,12 +2,13 @@
 
 import { useState } from 'react';
 import { services } from '@/app/data';
-import { i18n } from '@/app/i18n';
+import { useLanguage } from '@/contexts/LanguageContext';
 import Modal from '@/components/Modal';
 import CTAButton from '@/components/CTAButton';
 import './styles.css';
 
 export default function ServicesList() {
+  const { t } = useLanguage();
   const [selectedService, setSelectedService] = useState<number | null>(null);
 
   const openModal = (index: number) => {
@@ -22,7 +23,7 @@ export default function ServicesList() {
     <section id="services" className="services-list">
       <div className="services-list__container">
         <h2 className="services-list__title">
-          {i18n.servicesList.title}
+          {t.servicesList.title}
         </h2>
         <div className="services-list__grid">
           {services.map((service, index) => (
@@ -34,21 +35,21 @@ export default function ServicesList() {
                 onClick={() => openModal(index)}
                 className="services-list__link"
               >
-                {i18n.servicesList.learnMore}
+                {t.servicesList.learnMore}
               </button>
             </div>
           ))}
           <div className="services-list__card services-list__card--special">
             <div className="services-list__icon">📞</div>
-            <h3 className="services-list__card-title">{i18n.servicesList.profConsultation}</h3>
+            <h3 className="services-list__card-title">{t.servicesList.profConsultation}</h3>
             <p className="services-list__description">
-              {i18n.servicesList.profConsultationDesc}
+              {t.servicesList.profConsultationDesc}
             </p>
             <CTAButton
-              message={i18n.whatsapp.freeConsultation}
+              message={t.whatsapp.freeConsultation}
               className="services-list__button"
             >
-              {i18n.servicesList.signUp}
+              {t.servicesList.signUp}
             </CTAButton>
           </div>
         </div>
@@ -66,7 +67,7 @@ export default function ServicesList() {
               ))}
             </div>
             <CTAButton
-              message={i18n.whatsapp.serviceModal(services[selectedService].title)}
+              message={t.whatsapp.serviceModal(services[selectedService].title)}
               className="services-list__modal-button"
             >
               Записаться на консультацию

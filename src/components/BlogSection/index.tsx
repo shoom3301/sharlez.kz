@@ -2,12 +2,13 @@
 
 import { useState } from 'react';
 import { blogArticles } from '@/app/data';
-import { i18n } from '@/app/i18n';
+import { useLanguage } from '@/contexts/LanguageContext';
 import Modal from '@/components/Modal';
 import CTAButton from '@/components/CTAButton';
 import './styles.css';
 
 export default function BlogSection() {
+  const { t } = useLanguage();
   const [selectedArticle, setSelectedArticle] = useState<number | null>(null);
 
   const openModal = (index: number) => {
@@ -22,10 +23,10 @@ export default function BlogSection() {
     <section id="blog" className="blog-section">
       <div className="blog-section__container">
         <h2 className="blog-section__title">
-          {i18n.blog.title}
+          {t.blog.title}
         </h2>
         <p className="blog-section__subtitle">
-          {i18n.blog.subtitle}
+          {t.blog.subtitle}
         </p>
         <div className="blog-section__grid">
           {blogArticles.map((article, index) => (
@@ -38,7 +39,7 @@ export default function BlogSection() {
                 <h3 className="blog-section__article-title">{article.title}</h3>
                 <p className="blog-section__excerpt">{article.excerpt}</p>
                 <button onClick={() => openModal(index)} className="blog-section__read-more">
-                  {i18n.blog.readMore}
+                  {t.blog.readMore}
                 </button>
               </div>
             </div>
@@ -64,7 +65,7 @@ export default function BlogSection() {
               })}
             </div>
             <CTAButton
-              message={i18n.whatsapp.blogModal(blogArticles[selectedArticle].title)}
+              message={t.whatsapp.blogModal(blogArticles[selectedArticle].title)}
               className="blog-section__modal-button"
             >
               Записаться на консультацию
