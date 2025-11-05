@@ -1,6 +1,7 @@
 'use client';
 
 import { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+import { useRouter, usePathname } from 'next/navigation';
 import { Language, languages } from '@/app/i18n';
 import type { I18n } from '@/app/i18n';
 
@@ -13,41 +14,41 @@ interface LanguageContextType {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
+  const router = useRouter();
+  const pathname = usePathname();
   const [language, setLanguageState] = useState<Language>('ru');
 
   // Initialize language from URL on mount
   useEffect(() => {
-    const path = window.location.pathname;
-    const langFromPath = path.startsWith('/kk') ? 'kk' : 'ru';
+    const langFromPath = pathname.startsWith('/kk') ? 'kk' : 'ru';
     setLanguageState(langFromPath);
-  }, []);
+  }, [pathname]);
 
   const setLanguage = (lang: Language) => {
     setLanguageState(lang);
 
-    // Update URL
-    const currentPath = window.location.pathname;
+    // Navigate to the appropriate route
     let newPath: string;
 
     if (lang === 'kk') {
       // Switch to Kazakh
-      if (currentPath === '/' || currentPath === '') {
+      if (pathname === '/' || pathname === '') {
         newPath = '/kk';
-      } else if (currentPath.startsWith('/kk')) {
-        newPath = currentPath;
+      } else if (pathname.startsWith('/kk')) {
+        newPath = pathname;
       } else {
-        newPath = '/kk' + currentPath;
+        newPath = '/kk' + pathname;
       }
     } else {
       // Switch to Russian
-      if (currentPath.startsWith('/kk')) {
-        newPath = currentPath.replace(/^\/kk/, '') || '/';
+      if (pathname.startsWith('/kk')) {
+        newPath = pathname.replace(/^\/kk/, '') || '/';
       } else {
-        newPath = currentPath;
+        newPath = pathname;
       }
     }
 
-    window.history.pushState({}, '', newPath);
+    router.push(newPath);
   };
 
   const t = languages[language];
