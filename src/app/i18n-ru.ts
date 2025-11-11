@@ -16,7 +16,7 @@ export const i18n = {
     hero: {
         name: 'Шарлез Ринат',
         subtitle: 'Адвокат по уголовным и гражданским делам',
-        experience: '15 лет опыта | 200+ выигранных дел | Индивидуальный подход к каждому клиенту',
+        experience: '22 года опыта | 200+ выигранных дел | Индивидуальный подход к каждому клиенту',
         getConsultation: 'Получить консультацию',
         contacts: 'Контакты',
         photoAlt: 'Шарлез Ринат',
@@ -60,7 +60,7 @@ export const i18n = {
             },
         ],
         stats: {
-            experienceYears: '15+',
+            experienceYears: '22+',
             experienceLabel: 'лет опыта',
             clients: '500+',
             clientsLabel: 'клиентов',

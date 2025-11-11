@@ -27,7 +27,7 @@ export default function AboutSection() {
                         <div className="about-section__education">
                             {t.about.education.map((item, i) => {
                                 return (
-                                    <div className="about-section__education-item">
+                                    <div key={i} className="about-section__education-item">
                                         <h4 className="about-section__education-title">{item.source}</h4>
                                         <p className="about-section__education-desc">{item.desc}</p>
                                         <p className="about-section__education-years">{item.period}</p>
